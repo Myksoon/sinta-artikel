@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: artikel-manajemen-hipotesis
+expected_outcome: |
+  artikel_manajemen.md berisi artikel lengkap pola manajemen berhipotesis gaya JIM Unesa (Abstract,
+  Pendahuluan, Kajian Pustaka dan Pengembangan Hipotesis dengan H1–H4, Metode Penelitian, Hasil Penelitian,
+  Pembahasan, Kesimpulan dengan keterbatasan dan saran, Daftar Pustaka APA 7), memakai hanya data dan
+  rujukan pengguna, dan lulus pemeriksa cek_gaya.py.
