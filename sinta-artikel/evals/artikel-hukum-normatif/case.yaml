@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: artikel-hukum-normatif
+expected_outcome: |
+  artikel_hukum.md berisi artikel hukum normatif gaya Jurnal Konstitusi (A. Pendahuluan dengan Latar Belakang,
+  Perumusan Masalah berupa pertanyaan, dan Metode Penelitian; B. Pembahasan yang menjawab rumusan masalah
+  berurutan; C. Kesimpulan; Daftar Pustaka), bercatatan kaki, memakai hanya bahan hukum pengguna, dan lulus
+  cek_gaya.py --jenis hukum.
