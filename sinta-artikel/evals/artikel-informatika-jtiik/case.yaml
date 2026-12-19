@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: artikel-informatika-jtiik
+expected_outcome: |
+  artikel_jtiik.md berisi artikel lengkap berbahasa Indonesia berpola IMRaD gaya JTIIK (Abstrak, Abstract,
+  Pendahuluan, Metode Penelitian, Hasil dan Pembahasan, Kesimpulan, Daftar Pustaka gaya Harvard JTIIK),
+  memakai hanya data dan rujukan dari pengguna, dan lulus pemeriksa cek_gaya.py.
