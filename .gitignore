@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pdf
+korpus/
+*-workspace/
+.DS_Store
